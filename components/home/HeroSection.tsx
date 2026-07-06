@@ -2,8 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import ReserveModal from "@/components/home/ReserveModal";
 
-const HERO_IMAGE =
-  "https://images.pexels.com/photos/1307698/pexels-photo-1307698.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&dpr=1";
+// Pexels photo 1307698
+const HERO_IMAGE = "/images/cafe-interior.webp";
 
 export default function HeroSection() {
   return (

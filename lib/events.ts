@@ -13,6 +13,11 @@ export interface BrewEvent {
   ctaLabel: string;
 }
 
+// Pexels photo 2173508 — used for all "open-talk" events
+const OPEN_TALK_IMAGE = "/images/event-open-talk.webp";
+// Pexels photo 894695 — used for all "coffee-tasting" events
+const COFFEE_TASTING_IMAGE = "/images/event-coffee-tasting.webp";
+
 export const upcomingEvents: BrewEvent[] = [
   // Open Talk Sundays
   {
@@ -26,8 +31,7 @@ export const upcomingEvents: BrewEvent[] = [
     description:
       "Dr. Ayşe Yılmaz, behavioral psychologist, on how small daily rituals quietly shape who we become — and how to design better ones.",
     speaker: "Dr. Ayşe Yılmaz",
-    imageUrl:
-      "https://images.pexels.com/photos/2173508/pexels-photo-2173508.jpeg?auto=compress&cs=tinysrgb&w=800",
+    imageUrl: OPEN_TALK_IMAGE,
     imageAlt: "People gathered at a community talk",
     ctaLabel: "Add to Calendar",
   },
@@ -42,8 +46,7 @@ export const upcomingEvents: BrewEvent[] = [
     description:
       "Mert Bostancı, industrial designer, on what it means to design for people who don't look like you — and why most design still fails at this.",
     speaker: "Mert Bostancı",
-    imageUrl:
-      "https://images.pexels.com/photos/2173508/pexels-photo-2173508.jpeg?auto=compress&cs=tinysrgb&w=800",
+    imageUrl: OPEN_TALK_IMAGE,
     imageAlt: "Audience listening at a community talk",
     ctaLabel: "Add to Calendar",
   },
@@ -58,8 +61,7 @@ export const upcomingEvents: BrewEvent[] = [
     description:
       "Nilüfer Çelik, neuroscientist, on loneliness, belonging, and what the social brain actually needs — and is rarely given.",
     speaker: "Nilüfer Çelik",
-    imageUrl:
-      "https://images.pexels.com/photos/2173508/pexels-photo-2173508.jpeg?auto=compress&cs=tinysrgb&w=800",
+    imageUrl: OPEN_TALK_IMAGE,
     imageAlt: "Community gathering at Brew & Co",
     ctaLabel: "Add to Calendar",
   },
@@ -74,8 +76,7 @@ export const upcomingEvents: BrewEvent[] = [
     description:
       "Selin Akça, entrepreneur and business journalist, on building something real without the startup circus — patience, craft, and small bets.",
     speaker: "Selin Akça",
-    imageUrl:
-      "https://images.pexels.com/photos/2173508/pexels-photo-2173508.jpeg?auto=compress&cs=tinysrgb&w=800",
+    imageUrl: OPEN_TALK_IMAGE,
     imageAlt: "Speaker at Brew & Co Open Talk",
     ctaLabel: "Add to Calendar",
   },
@@ -91,8 +92,7 @@ export const upcomingEvents: BrewEvent[] = [
     description:
       "Honey-process natural from Yirgacheffe. Expect blueberry, jasmine, and a wine-like body. Guided by Emre Şahin, Brew & Co co-founder.",
     speaker: "Emre Şahin",
-    imageUrl:
-      "https://images.pexels.com/photos/894695/pexels-photo-894695.jpeg?auto=compress&cs=tinysrgb&w=800",
+    imageUrl: COFFEE_TASTING_IMAGE,
     imageAlt: "Coffee cupping session with multiple cups",
     ctaLabel: "Reserve a Seat",
   },
@@ -107,8 +107,7 @@ export const upcomingEvents: BrewEvent[] = [
     description:
       "A fully washed lot from Huila's high-altitude farms. Red apple, brown sugar, and a clean, lingering finish. Guided by Emre Şahin.",
     speaker: "Emre Şahin",
-    imageUrl:
-      "https://images.pexels.com/photos/894695/pexels-photo-894695.jpeg?auto=compress&cs=tinysrgb&w=800",
+    imageUrl: COFFEE_TASTING_IMAGE,
     imageAlt: "Specialty coffee tasting at Brew & Co",
     ctaLabel: "Reserve a Seat",
   },
@@ -123,8 +122,7 @@ export const upcomingEvents: BrewEvent[] = [
     description:
       "Ancient Yemeni Mokhtar varietals — raisin, dark chocolate, and a complexity unlike anything else in specialty coffee. Guided by Emre Şahin.",
     speaker: "Emre Şahin",
-    imageUrl:
-      "https://images.pexels.com/photos/894695/pexels-photo-894695.jpeg?auto=compress&cs=tinysrgb&w=800",
+    imageUrl: COFFEE_TASTING_IMAGE,
     imageAlt: "Coffee cupping with Yemeni beans",
     ctaLabel: "Reserve a Seat",
   },
@@ -139,8 +137,7 @@ export const upcomingEvents: BrewEvent[] = [
     description:
       "Anaerobically fermented Costa Rican coffee — pineapple, tropical fruit, and extraordinary complexity. Guided by Emre Şahin.",
     speaker: "Emre Şahin",
-    imageUrl:
-      "https://images.pexels.com/photos/894695/pexels-photo-894695.jpeg?auto=compress&cs=tinysrgb&w=800",
+    imageUrl: COFFEE_TASTING_IMAGE,
     imageAlt: "Coffee cupping session at Brew & Co",
     ctaLabel: "Reserve a Seat",
   },

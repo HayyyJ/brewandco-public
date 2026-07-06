@@ -8,14 +8,14 @@ export const metadata: Metadata = {
     "Meet Defne and Emre, the founders of Brew & Co in Karaköy, Istanbul.",
 };
 
-const ABOUT_HERO =
-  "https://images.pexels.com/photos/3184188/pexels-photo-3184188.jpeg?auto=compress&cs=tinysrgb&w=1920&h=800&dpr=1";
+// Pexels photo 3184188
+const ABOUT_HERO = "/images/about-hero.webp";
 
-const FOUNDERS_PORTRAIT =
-  "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg?auto=compress&cs=tinysrgb&w=800";
+// Pexels photo 1024993
+const FOUNDERS_PORTRAIT = "/images/founders-portrait.webp";
 
-const CAFE_ATMOSPHERE =
-  "https://images.pexels.com/photos/1307698/pexels-photo-1307698.jpeg?auto=compress&cs=tinysrgb&w=1920&h=600&dpr=1";
+// Pexels photo 1307698 (same source as HeroSection's HERO_IMAGE)
+const CAFE_ATMOSPHERE = "/images/cafe-interior.webp";
 
 const values = [
   {
