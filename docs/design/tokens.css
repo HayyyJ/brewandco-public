@@ -1,0 +1,248 @@
+/*
+  Brew & Co — Design Tokens
+  Tailwind v4 compatible (@theme inline syntax)
+  Copy this block into app/globals.css or import it directly.
+
+  Two visual themes derived from reference images:
+    Dark  (1png) → espresso + gold    — luxury, intimate, nighttime
+    Light (2png) → latte + mocha      — airy, organic, daytime
+*/
+
+@import "tailwindcss";
+
+@theme {
+
+  /* ═══════════════════════════════════════════
+     SHARED BRAND COLORS
+  ═══════════════════════════════════════════ */
+
+  /* Gold scale — accent used in both themes */
+  --color-gold-900:      #6b4e10;
+  --color-gold-800:      #8b6a1a;
+  --color-gold-700:      #a07c28;
+  --color-gold-600:      #b8922e;
+  --color-gold-500:      #c9a84c;   /* dark-theme primary accent */
+  --color-gold-400:      #d4b86a;
+  --color-gold-300:      #dfc98e;
+  --color-gold-200:      #ebddb8;
+  --color-gold-100:      #f5f0e3;
+
+  /* Amber surface — stats bar background (dark theme) */
+  --color-amber-surface: #bfa76a;
+
+  /* Bronze scale — italic accent + eyebrow (light theme) */
+  --color-bronze-900:    #7a4e08;
+  --color-bronze-800:    #96621a;
+  --color-bronze-700:    #a87220;
+  --color-bronze-600:    #b58028;
+  --color-bronze-500:    #b5862b;   /* light-theme primary accent */
+  --color-bronze-400:    #c99a3e;
+  --color-bronze-300:    #d8b060;
+  --color-bronze-200:    #e9cfa0;
+  --color-bronze-100:    #f5e8cc;
+
+  /* ═══════════════════════════════════════════
+     DARK THEME — Espresso palette (1png)
+  ═══════════════════════════════════════════ */
+
+  --color-espresso-950:  #0d0d0d;
+  --color-espresso-900:  #141414;
+  --color-espresso-800:  #1a1a1a;   /* primary dark background */
+  --color-espresso-700:  #252525;   /* elevated surface */
+  --color-espresso-600:  #2e2e2e;   /* borders */
+  --color-espresso-500:  #3d3d3d;
+
+  --color-stone-100:     #eeeeee;
+  --color-stone-200:     #cccccc;   /* dark-theme body text */
+  --color-stone-300:     #aaaaaa;
+  --color-stone-400:     #888888;   /* captions */
+  --color-stone-500:     #666666;
+  --color-stone-600:     #444444;
+  --color-stone-700:     #2a2a2a;
+
+  /* ═══════════════════════════════════════════
+     LIGHT THEME — Latte palette (2png)
+  ═══════════════════════════════════════════ */
+
+  /* Latte cream backgrounds */
+  --color-latte-50:      #fdfaf6;   /* features bar / white sections */
+  --color-latte-100:     #f8f2e8;
+  --color-latte-200:     #f2e9da;   /* hero background */
+  --color-latte-300:     #e9dccb;   /* card backgrounds */
+  --color-latte-400:     #ddd0bc;   /* borders, dividers */
+  --color-latte-500:     #c4ab8a;
+  --color-latte-600:     #a58a6a;
+
+  /* Icon circle fill (features bar) */
+  --color-latte-icon:    #ede5d8;
+
+  /* Mocha brown — text and buttons (light theme) */
+  --color-mocha-950:     #180a03;
+  --color-mocha-900:     #2a1409;   /* primary headings */
+  --color-mocha-800:     #3d2010;   /* nav links, strong text */
+  --color-mocha-700:     #5c3522;   /* body text */
+  --color-mocha-600:     #7a4830;   /* secondary body */
+  --color-mocha-500:     #9a5e42;
+  --color-mocha-400:     #b87a5e;
+
+  /* ═══════════════════════════════════════════
+     SEMANTIC ALIASES
+     Switch these to flip between themes.
+  ═══════════════════════════════════════════ */
+
+  /* --- Default: Dark theme (1png) --- */
+  --color-background:         var(--color-espresso-800);
+  --color-background-alt:     var(--color-espresso-900);
+  --color-surface:            var(--color-espresso-700);
+  --color-accent:             var(--color-gold-500);
+  --color-accent-hover:       var(--color-gold-400);
+  --color-accent-muted:       var(--color-gold-800);
+  --color-foreground:         #ffffff;
+  --color-foreground-muted:   var(--color-stone-300);
+  --color-foreground-subtle:  var(--color-stone-400);
+  --color-border:             var(--color-espresso-600);
+  --color-border-accent:      var(--color-gold-500);
+
+  /* Light theme overrides — apply via [data-theme="light"] or .theme-light */
+  /* See style-guide.md for usage */
+
+  /* ═══════════════════════════════════════════
+     TYPOGRAPHY
+  ═══════════════════════════════════════════ */
+
+  --font-display:  "Playfair Display", Georgia, serif;
+  --font-sans:     var(--font-geist-sans), "Inter", system-ui, sans-serif;
+  --font-mono:     var(--font-geist-mono), "Fira Code", monospace;
+
+  /* Font sizes */
+  --font-size-2xs:  0.625rem;   /* 10px */
+  --font-size-xs:   0.75rem;    /* 12px */
+  --font-size-sm:   0.875rem;   /* 14px */
+  --font-size-base: 1rem;       /* 16px */
+  --font-size-lg:   1.125rem;   /* 18px */
+  --font-size-xl:   1.25rem;    /* 20px */
+  --font-size-2xl:  1.5rem;     /* 24px */
+  --font-size-3xl:  1.875rem;   /* 30px */
+  --font-size-4xl:  2.25rem;    /* 36px */
+  --font-size-5xl:  3rem;       /* 48px */
+  --font-size-6xl:  3.75rem;    /* 60px */
+  --font-size-7xl:  4.5rem;     /* 72px */
+  --font-size-8xl:  6rem;       /* 96px */
+
+  /* Font weights */
+  --font-weight-normal:    400;
+  --font-weight-medium:    500;
+  --font-weight-semibold:  600;
+  --font-weight-bold:      700;
+  --font-weight-extrabold: 800;
+
+  /* Line heights */
+  --line-height-tight:   1.1;
+  --line-height-snug:    1.25;
+  --line-height-normal:  1.5;
+  --line-height-relaxed: 1.75;
+
+  /* Letter spacing */
+  --tracking-tightest: -0.04em;
+  --tracking-tighter:  -0.02em;
+  --tracking-tight:    -0.01em;
+  --tracking-normal:   0em;
+  --tracking-wide:     0.05em;
+  --tracking-wider:    0.1em;
+  --tracking-widest:   0.2em;
+
+  /* ═══════════════════════════════════════════
+     SPACING
+  ═══════════════════════════════════════════ */
+
+  --spacing-px:   1px;
+  --spacing-0:    0px;
+  --spacing-1:    0.25rem;   /* 4px  */
+  --spacing-2:    0.5rem;    /* 8px  */
+  --spacing-3:    0.75rem;   /* 12px */
+  --spacing-4:    1rem;      /* 16px */
+  --spacing-5:    1.25rem;   /* 20px */
+  --spacing-6:    1.5rem;    /* 24px */
+  --spacing-8:    2rem;      /* 32px */
+  --spacing-10:   2.5rem;    /* 40px */
+  --spacing-12:   3rem;      /* 48px */
+  --spacing-14:   3.5rem;    /* 56px */
+  --spacing-16:   4rem;      /* 64px */
+  --spacing-20:   5rem;      /* 80px */
+  --spacing-24:   6rem;      /* 96px */
+  --spacing-32:   8rem;      /* 128px */
+  --spacing-40:   10rem;     /* 160px */
+  --spacing-48:   12rem;     /* 192px */
+  --spacing-64:   16rem;     /* 256px */
+
+  /* ═══════════════════════════════════════════
+     BORDER RADIUS
+  ═══════════════════════════════════════════ */
+
+  --radius-none:  0px;
+  --radius-sm:    0.125rem;
+  --radius-md:    0.25rem;
+  --radius-lg:    0.5rem;
+  --radius-xl:    0.75rem;
+  --radius-2xl:   1rem;
+  --radius-3xl:   1.5rem;
+  --radius-full:  9999px;    /* pill — primary in light theme */
+
+  /* ═══════════════════════════════════════════
+     SHADOWS
+  ═══════════════════════════════════════════ */
+
+  /* Dark theme shadows */
+  --shadow-sm:      0 1px 2px 0 rgb(0 0 0 / 0.4);
+  --shadow-md:      0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.4);
+  --shadow-lg:      0 10px 15px -3px rgb(0 0 0 / 0.6), 0 4px 6px -4px rgb(0 0 0 / 0.4);
+  --shadow-xl:      0 20px 25px -5px rgb(0 0 0 / 0.7), 0 8px 10px -6px rgb(0 0 0 / 0.4);
+  --shadow-gold:    0 0 20px 0 rgb(201 168 76 / 0.2);
+  --shadow-gold-lg: 0 0 40px 0 rgb(201 168 76 / 0.15);
+
+  /* Light theme shadows */
+  --shadow-latte-sm: 0 1px 3px 0 rgb(42 20 9 / 0.08);
+  --shadow-latte-md: 0 4px 12px -2px rgb(42 20 9 / 0.12);
+  --shadow-latte-lg: 0 10px 24px -4px rgb(42 20 9 / 0.14);
+
+  /* ═══════════════════════════════════════════
+     TRANSITIONS / ANIMATION
+  ═══════════════════════════════════════════ */
+
+  --ease-in:      cubic-bezier(0.4, 0, 1, 1);
+  --ease-out:     cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out:  cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-smooth:  cubic-bezier(0.25, 0.1, 0.25, 1);
+
+  --duration-fast:   150ms;
+  --duration-base:   250ms;
+  --duration-slow:   400ms;
+  --duration-slower: 600ms;
+
+  /* ═══════════════════════════════════════════
+     LAYOUT
+  ═══════════════════════════════════════════ */
+
+  --max-width-sm:   640px;
+  --max-width-md:   768px;
+  --max-width-lg:   1024px;
+  --max-width-xl:   1280px;
+  --max-width-2xl:  1440px;
+  --max-width-site: 1440px;
+}
+
+/* ─── Light theme CSS class override ─── */
+.theme-light,
+[data-theme="light"] {
+  --color-background:         var(--color-latte-200);
+  --color-background-alt:     var(--color-latte-50);
+  --color-surface:            var(--color-latte-300);
+  --color-accent:             var(--color-bronze-500);
+  --color-accent-hover:       var(--color-bronze-400);
+  --color-accent-muted:       var(--color-bronze-200);
+  --color-foreground:         var(--color-mocha-900);
+  --color-foreground-muted:   var(--color-mocha-700);
+  --color-foreground-subtle:  var(--color-mocha-600);
+  --color-border:             var(--color-latte-400);
+  --color-border-accent:      var(--color-bronze-500);
+}

@@ -1,0 +1,40 @@
+category,name,description,price,badge
+Espresso,Espresso,"Classic double ristretto shot — rich, syrupy and intense",3.50,House Favorite
+Espresso,Americano,"Double espresso pulled long with hot water, clean and smooth",4.00,
+Espresso,Flat White,"Two ristretto shots with a tight pour of silky velvety microfoam",5.25,Popular
+Espresso,Cappuccino,"Equal thirds of espresso, steamed milk and thick dry foam",4.75,Popular
+Espresso,Cortado,"Double espresso cut with an equal measure of warm milk — bold and balanced",4.50,House Favorite
+Espresso,Macchiato,"Double espresso dotted with a spoonful of foam, nothing more",4.25,
+Espresso,Latte,"Double espresso with generous steamed milk and a thin layer of foam",5.50,Popular
+Espresso,Mocha,"Double espresso with single-origin dark chocolate and steamed milk",5.75,
+Espresso,Brew & Co Signature,"Triple ristretto with oat milk, vanilla bean and salted caramel cold foam",7.50,House Favorite
+Espresso,Honey Lavender Latte,"Double espresso with lavender-infused honey and oat milk — floral and warm",6.25,Seasonal
+Greens,Classic Matcha Latte,"Ceremonial-grade Japanese matcha whisked with steamed whole milk",5.75,Popular
+Greens,Coconut Matcha Mist,"Ceremonial matcha with coconut milk, honey and a hint of vanilla",6.25,House Favorite
+Greens,Hojicha Latte,"Roasted green tea with warm oat milk — earthy, toasty and low caffeine",5.75,New
+Greens,Jasmine Pearl Tea,"Whole-leaf jasmine pearls steeped to order, light and delicately floral",4.25,
+Greens,Golden Turmeric Latte,"Turmeric, ginger, cinnamon and black pepper in warm oat milk",5.50,Popular
+Greens,Chamomile Honey Latte,"Whole chamomile steeped in steamed oat milk with raw honey",5.25,Seasonal
+Pastries,Almond Croissant,"Twice-baked with almond frangipane and toasted flaked almonds",4.50,House Favorite
+Pastries,Butter Croissant,"Classic French lamination, made in-house daily — deeply buttery and flaky",3.75,Popular
+Pastries,Cardamom Morning Bun,"Enriched dough rolled with cardamom sugar and candied orange zest",4.25,House Favorite
+Pastries,Kouign-Amann,"Caramelised Breton butter cake — shatteringly crisp on the outside, soft within",4.75,Seasonal
+Pastries,Pain au Chocolat,"Single-origin 70% dark chocolate bar wrapped in laminated dough",4.50,Popular
+Pastries,Banana Brown Butter Loaf,"Dense and moist with caramelised banana and toasted walnuts",4.00,
+Pastries,Lemon Ricotta Muffin,"Light and cloud-like with lemon zest ricotta batter and a citrus glaze",3.75,New
+Pastries,Pistachio Rose Financier,"Browned butter almond cake with pistachios and dried rose petals",4.25,House Favorite
+Sandwiches,Prosciutto & Fig,"San Daniele prosciutto, fig jam, brie and wild rocket on sourdough",13.50,House Favorite
+Sandwiches,Smoked Salmon Bagel,"Cold-smoked salmon, whipped cream cheese, capers, dill and pickled red onion",14.00,Popular
+Sandwiches,Avocado & Poached Egg,"Smashed avocado, soft poached egg, chilli flakes and dukkah on seeded rye",12.50,Popular
+Sandwiches,Roasted Chicken Ciabatta,"Herb-roasted chicken, sundried tomato, rocket and lemon aioli on ciabatta",13.00,
+Sandwiches,Caprese Focaccia,"Buffalo mozzarella, heirloom tomato and house basil pesto on rosemary focaccia",12.00,Vegetarian
+Sandwiches,Mushroom & Gruyère,"Sautéed wild mushrooms, aged gruyère and whole-grain Dijon on a butter croissant",13.50,House Favorite
+Sandwiches,BLT Sourdough,"Smoked streaky bacon, heirloom tomato, gem lettuce and chive mayo on thick sourdough",12.50,
+Cold Drinks,Cold Brew,"Single-origin beans steeped cold for 18 hours — smooth, low-acid and naturally sweet",5.50,Popular
+Cold Drinks,Nitro Cold Brew,"House cold brew charged with nitrogen for a silky cascade and creamy head",6.25,House Favorite
+Cold Drinks,Iced Oat Latte,"Double espresso over ice with oat milk — clean, light and dairy-free",5.75,Popular
+Cold Drinks,Iced Matcha Lemonade,"Ceremonial matcha shaken with fresh-squeezed lemon and cane sugar over ice",6.00,New
+Cold Drinks,Sparkling Cascara,"Coffee-cherry tea naturally fermented and lightly carbonated — tart and tropical",5.50,House Favorite
+Cold Drinks,Iced Vanilla Bean Latte,"House vanilla bean syrup, double espresso and milk shaken over ice",6.25,
+Cold Drinks,Cold Brew Tonic,"House cold brew poured over ice tonic with a twist of orange peel",6.00,Seasonal
+Cold Drinks,Brew Lemonade,"House-pressed lemonade with rosemary syrup, fresh mint and a pinch of sea salt",4.50,Seasonal

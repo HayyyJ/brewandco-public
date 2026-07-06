@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── SHARED BRAND COLORS ──────────────────────────── */
+  --color-gold-900: #6b4e10;
+  --color-gold-800: #8b6a1a;
+  --color-gold-700: #a07c28;
+  --color-gold-600: #b8922e;
+  --color-gold-500: #c9a84c;
+  --color-gold-400: #d4b86a;
+  --color-gold-300: #dfc98e;
+  --color-gold-200: #ebddb8;
+  --color-gold-100: #f5f0e3;
+
+  --color-amber-surface: #bfa76a;
+
+  --color-bronze-900: #7a4e08;
+  --color-bronze-800: #96621a;
+  --color-bronze-700: #a87220;
+  --color-bronze-600: #b58028;
+  --color-bronze-500: #b5862b;
+  --color-bronze-400: #c99a3e;
+  --color-bronze-300: #d8b060;
+  --color-bronze-200: #e9cfa0;
+  --color-bronze-100: #f5e8cc;
+
+  /* ── DARK THEME ───────────────────────────────────── */
+  --color-espresso-950: #0d0d0d;
+  --color-espresso-900: #141414;
+  --color-espresso-800: #1a1a1a;
+  --color-espresso-700: #252525;
+  --color-espresso-600: #2e2e2e;
+  --color-espresso-500: #3d3d3d;
+
+  --color-stone-100: #eeeeee;
+  --color-stone-200: #cccccc;
+  --color-stone-300: #aaaaaa;
+  --color-stone-400: #888888;
+  --color-stone-500: #666666;
+  --color-stone-600: #444444;
+  --color-stone-700: #2a2a2a;
+
+  /* ── LIGHT THEME ──────────────────────────────────── */
+  --color-latte-50:   #fdfaf6;
+  --color-latte-100:  #f8f2e8;
+  --color-latte-200:  #f2e9da;
+  --color-latte-300:  #e9dccb;
+  --color-latte-400:  #ddd0bc;
+  --color-latte-500:  #c4ab8a;
+  --color-latte-600:  #a58a6a;
+  --color-latte-icon: #ede5d8;
+
+  --color-mocha-950: #180a03;
+  --color-mocha-900: #2a1409;
+  --color-mocha-800: #3d2010;
+  --color-mocha-700: #5c3522;
+  --color-mocha-600: #7a4830;
+  --color-mocha-500: #9a5e42;
+  --color-mocha-400: #b87a5e;
+
+  /* ── SEMANTIC DEFAULTS (dark) ─────────────────────── */
+  --color-background:        var(--color-espresso-800);
+  --color-background-alt:    var(--color-espresso-900);
+  --color-surface:           var(--color-espresso-700);
+  --color-accent:            var(--color-gold-500);
+  --color-accent-hover:      var(--color-gold-400);
+  --color-accent-muted:      var(--color-gold-800);
+  --color-foreground:        #ffffff;
+  --color-foreground-muted:  var(--color-stone-300);
+  --color-foreground-subtle: var(--color-stone-400);
+  --color-border:            var(--color-espresso-600);
+  --color-border-accent:     var(--color-gold-500);
+
+  /* ── TYPOGRAPHY ───────────────────────────────────── */
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-sans:    var(--font-geist-sans), "Inter", system-ui, sans-serif;
+  --font-mono:    var(--font-geist-mono), "Fira Code", monospace;
+
+  /* ── BORDER RADIUS ────────────────────────────────── */
+  --radius-none: 0px;
+  --radius-sm:   0.125rem;
+  --radius-md:   0.25rem;
+  --radius-lg:   0.5rem;
+  --radius-xl:   0.75rem;
+  --radius-2xl:  1rem;
+  --radius-3xl:  1.5rem;
+  --radius-full: 9999px;
+
+  /* ── SHADOWS ──────────────────────────────────────── */
+  --shadow-latte-sm: 0 1px 3px 0 rgb(42 20 9 / 0.08);
+  --shadow-latte-md: 0 4px 12px -2px rgb(42 20 9 / 0.12);
+  --shadow-latte-lg: 0 10px 24px -4px rgb(42 20 9 / 0.14);
+
+  /* ── LAYOUT ───────────────────────────────────────── */
+  --max-width-site: 1440px;
+}
+
+/* Light theme — activated by data-theme="light" on <html> */
+[data-theme="light"],
+.theme-light {
+  --color-background:        var(--color-latte-200);
+  --color-background-alt:    var(--color-latte-50);
+  --color-surface:           var(--color-latte-300);
+  --color-accent:            var(--color-bronze-500);
+  --color-accent-hover:      var(--color-bronze-400);
+  --color-accent-muted:      var(--color-bronze-200);
+  --color-foreground:        var(--color-mocha-900);
+  --color-foreground-muted:  var(--color-mocha-700);
+  --color-foreground-subtle: var(--color-mocha-600);
+  --color-border:            var(--color-latte-400);
+  --color-border-accent:     var(--color-bronze-500);
+}
+
+body {
+  background-color: var(--color-latte-200);
+  color: var(--color-mocha-700);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
