@@ -63,7 +63,7 @@ export default function Footer() {
             <Clock size={16} className="mt-0.5 flex-shrink-0 text-bronze-500" strokeWidth={1.5} />
             <div className="font-sans text-sm leading-relaxed">
               <p>Mon – Fri &nbsp; 07:00 – 22:00</p>
-              <p>Sat – Sun &nbsp; 08:00 – 23:00</p>
+              <p>Sat – Sun &nbsp; 09:00 – 21:00</p>
             </div>
           </div>
         </div>
